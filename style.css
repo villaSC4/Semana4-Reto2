@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(233, 47%, 7%);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.tarjeta {
+    background-color: hsl(244, 38%, 16%);
+    width: 327px;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+
+.contenedor-foto {
+    position: relative;
+    background-color: hsl(277, 64%, 61%);
+    height: 240px;
+}
+
+.foto-header {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido {
+    padding: 40px 32px;
+}
+
+h1 {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.resaltado {
+    color: hsl(277, 64%, 61%);
+}
+
+.descripcion {
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+
+.estadisticas {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.numero {
+    display: block;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.etiqueta {
+    display: block;
+    color: hsla(0, 0%, 100%, 0.6);
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
